@@ -658,5 +658,40 @@
    "\u26a0 Backlog SHRINKING \u2014 booking slower than delivery. You are below breakeven pace ($60/day equivalent).",
    "PRICE GATE (manual check): if the calendar shows 30 consecutive days booked with ZERO idle days \u2192 raise day rate 10-15% on new quotes only. 60-90 days booked = second-crew signal, not price."
   ]
+ },
+ {
+  "spend": 3350.26,
+  "leads": 76,
+  "consults": 20,
+  "wins": 4,
+  "won_value": 3475.0,
+  "avg_value": 868.75,
+  "cpl": 44.082368421052635,
+  "cac": 837.565,
+  "booking_rate": 0.2631578947368421,
+  "close_rate_lead": 0.05263157894736842,
+  "close_rate_consult": 0.2,
+  "booked_days": 3.475,
+  "cost_per_booked_day": 964.1035971223022,
+  "romi": 0.3111698793526472,
+  "biz_margin": 1042.5,
+  "reinvest_owed": 347.5,
+  "daily_spend": 239.30428571428573,
+  "booked_days_per_mo": 7.446428571428571,
+  "net_backlog_growth": -10.553571428571429,
+  "n_resolved": 6,
+  "pending_consults": 14,
+  "close_rate_resolved": 0.6666666666666666,
+  "upcoming_consults": 8,
+  "date": "2026-11-30",
+  "actions": [
+   "REDUCE/HOLD \u2014 cost/booked-day $964 is 2x model. Diagnose in order: (1) consult show rate, (2) close rate vs 8% floor, (3) creative fatigue. Do NOT kill creative on CPL.",
+   "REINVEST: $348 owed to ad budget this window ($100 \u00d7 3.5 booked days). Business margin retained after reinvest: $695."
+  ],
+  "flags": [
+   "\u26a0 Close rate 5% is below the 8% floor on meaningful volume. If this follows a price step, hold price. If not, it's a sales-process issue, not pricing.",
+   "\u26a0 Backlog SHRINKING \u2014 booking slower than delivery. You are below breakeven pace ($60/day equivalent).",
+   "PRICE GATE (manual check): if the calendar shows 30 consecutive days booked with ZERO idle days \u2192 raise day rate 10-15% on new quotes only. 60-90 days booked = second-crew signal, not price."
+  ]
  }
 ]
