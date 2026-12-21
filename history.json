@@ -763,5 +763,40 @@
    "11 consult(s) booked but not yet resolved \u2014 close rate (80% of 10 resolved so far) will firm up as those run.",
    "PRICE GATE (manual check): if the calendar shows 30 consecutive days booked with ZERO idle days \u2192 raise day rate 10-15% on new quotes only. 60-90 days booked = second-crew signal, not price."
   ]
+ },
+ {
+  "spend": 9285.49,
+  "leads": 105,
+  "consults": 30,
+  "wins": 16,
+  "won_value": 22700.0,
+  "avg_value": 1418.75,
+  "cpl": 88.4332380952381,
+  "cac": 580.343125,
+  "booking_rate": 0.2857142857142857,
+  "close_rate_lead": 0.1523809523809524,
+  "close_rate_consult": 0.5333333333333333,
+  "booked_days": 22.7,
+  "cost_per_booked_day": 409.052422907489,
+  "romi": 0.73340232987166,
+  "biz_margin": 6810.0,
+  "reinvest_owed": 2270.0,
+  "daily_spend": 663.2492857142857,
+  "booked_days_per_mo": 48.642857142857146,
+  "net_backlog_growth": 30.642857142857146,
+  "n_resolved": 17,
+  "pending_consults": 13,
+  "close_rate_resolved": 0.9411764705882353,
+  "upcoming_consults": 8,
+  "date": "2026-12-21",
+  "actions": [
+   "REDUCE/HOLD \u2014 cost/booked-day $409 is 2x model. Diagnose in order: (1) consult show rate, (2) close rate vs 8% floor, (3) creative fatigue. Do NOT kill creative on CPL.",
+   "REINVEST: $2270 owed to ad budget this window ($100 \u00d7 22.7 booked days). Business margin retained after reinvest: $4540.",
+   "BACKLOG: growing ~31 days/mo. On pace to hit the 30-day zero-gap price gate in ~1.0 months at this rate."
+  ],
+  "flags": [
+   "13 consult(s) booked but not yet resolved \u2014 close rate (94% of 17 resolved so far) will firm up as those run.",
+   "PRICE GATE (manual check): if the calendar shows 30 consecutive days booked with ZERO idle days \u2192 raise day rate 10-15% on new quotes only. 60-90 days booked = second-crew signal, not price."
+  ]
  }
 ]
